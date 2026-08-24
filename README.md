@@ -9,8 +9,6 @@
 
 다중 에이전트 + 생성형 에이전트 아키텍처(Generative Agents, Park et al. 2023) 기반.
 
-![같은 정책이 시민마다 다르게 닿는다 — 수혜·경계·사각지대로 갈린 시뮬레이션 결과와 막힌 지점](docs/village_covers.png)
-
 ---
 
 ## 핵심 기능
