@@ -8,6 +8,8 @@
 한 장의 종합 리포트(시민 반응 + 접근 여정 + 개선 제안, 다운로드 가능)로 정리해 줍니다.
 
 다중 에이전트 + 생성형 에이전트 아키텍처(Generative Agents, Park et al. 2023) 기반.
+<img width="1592" height="839" alt="image" src="https://github.com/user-attachments/assets/98daf279-bdf1-467a-8e68-73a2ef7346db" />
+<img width="1547" height="664" alt="image" src="https://github.com/user-attachments/assets/1bc751db-2b5c-4d98-aa27-3bae79f79405" />
 
 ---
 
